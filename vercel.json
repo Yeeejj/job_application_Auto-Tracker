@@ -1,0 +1,12 @@
+{
+  "rewrites": [
+    { "source": "/api/(.*)", "destination": "/api/$1" },
+    { "source": "/((?!api/).*)", "destination": "/index.html" }
+  ],
+  "env": {
+    "ANTHROPIC_API_KEY": "@anthropic-api-key",
+    "ONET_USERNAME": "@onet-username",
+    "ONET_PASSWORD": "@onet-password",
+    "BLS_API_KEY": "@bls-api-key"
+  }
+}
